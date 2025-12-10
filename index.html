@@ -1,62 +1,411 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-        <title>My Cool Site</title>
-        <meta charset="utf-8" />
-        <meta name="generator" content="Pelican" />
-        <link href="https://harryz6560.github.io/feeds/all.atom.xml" type="application/atom+xml" rel="alternate" title="My Cool Site Full Atom Feed" />
 
-  <link rel="stylesheet" type="text/css" href="https://harryz6560.github.io/theme/style.css" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Zhao - AI Engineer & Full-Stack Developer</title>
+    <meta name="description"
+        content="Harry Zhao's personal portfolio showcasing AI engineering, full-stack development, and machine learning projects.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <link rel="preload" href="Harry_Zhao_Resume_2025.pdf" as="document">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
-<body id="index" class="home">
-        <header id="banner" class="body">
-                <h1><a href="https://harryz6560.github.io/">My Cool Site</a></h1>
-        </header><!-- /#banner -->
-        <nav id="menu"><ul>
-            <li><a href="https://harryz6560.github.io/category/blog.html">Blog</a></li>
-        </ul></nav><!-- /#menu -->
-<section id="content">
-<h2>All articles</h2>
+<body>
+    <!-- Minimal Background -->
+    <div class="bg-grid"></div>
+    <div class="bg-gradient"></div>
 
-<ol id="post-list">
-        <li><article class="hentry">
-                <header> <h2 class="entry-title"><a href="https://harryz6560.github.io/my-second-article.html" rel="bookmark" title="Permalink to My second Article">My second Article</a></h2> </header>
-                <footer class="post-info">
-                    <time class="published" datetime="2023-10-09T09:00:00-06:00"> Mon 09 October 2023 </time>
-                    <address class="vcard author">By
-                        <a class="url fn" href="https://harryz6560.github.io/author/harry.html">harry</a>
-                    </address>
-                </footer><!-- /.post-info -->
-                <div class="entry-content"> <p>this is my second one.</p> </div><!-- /.entry-content -->
-        </article></li>
-        <li><article class="hentry">
-                <header> <h2 class="entry-title"><a href="https://harryz6560.github.io/my-third-article.html" rel="bookmark" title="Permalink to My third Article">My third Article</a></h2> </header>
-                <footer class="post-info">
-                    <time class="published" datetime="2023-10-09T09:00:00-06:00"> Mon 09 October 2023 </time>
-                    <address class="vcard author">By
-                        <a class="url fn" href="https://harryz6560.github.io/author/harry.html">harry</a>
-                    </address>
-                </footer><!-- /.post-info -->
-                <div class="entry-content"> <p>this is my third one.</p> </div><!-- /.entry-content -->
-        </article></li>
-        <li><article class="hentry">
-                <header> <h2 class="entry-title"><a href="https://harryz6560.github.io/my-first-article.html" rel="bookmark" title="Permalink to My First Article">My First Article</a></h2> </header>
-                <footer class="post-info">
-                    <time class="published" datetime="2019-01-07T08:00:00-07:00"> Mon 07 January 2019 </time>
-                    <address class="vcard author">By
-                        <a class="url fn" href="https://harryz6560.github.io/author/danger-doggo.html">Danger Doggo</a>
-                    </address>
-                </footer><!-- /.post-info -->
-                <div class="entry-content"> <p>I like free static web hosting.</p> </div><!-- /.entry-content -->
-        </article></li>
-</ol><!-- /#posts-list -->
-</section><!-- /#content -->
-        <footer id="contentinfo" class="body">
-                <address id="about" class="vcard body">
-                Proudly powered by <a href="https://getpelican.com/">Pelican</a>,
-                which takes great advantage of <a href="https://www.python.org/">Python</a>.
-                </address><!-- /#about -->
-        </footer><!-- /#contentinfo -->
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">Harry Zhao</a>
+            <div class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-eyebrow">AI Engineer & Full-Stack Developer</div>
+                <h1 class="hero-title">
+                    Building intelligent<br>
+                    systems that matter.
+                </h1>
+                <p class="hero-subtitle">
+                    I create AI-powered solutions and scalable applications
+                    that transform how businesses operate.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                    <button class="btn btn-ghost" id="viewResumeBtn">View Resume</button>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-grid">
+                <div class="section-header">
+                    <span class="label">About</span>
+                    <h2 class="section-title">
+                        Computing Science student at the University of Alberta
+                        with a focus on AI and full-stack development.
+                    </h2>
+                </div>
+                <div class="section-content">
+                    <p class="text-large">
+                        From developing agentic AI chatbots at PETRONAS to architecting
+                        cloud solutions at Sun Life, I deliver high-impact solutions that
+                        drive measurable results.
+                    </p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-value" data-count="3.8">0</span>
+                            <span class="stat-label">GPA</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" data-count="4">0</span>
+                            <span class="stat-label">Internships</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value" data-count="20">0</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-section">
+                <div class="skill-group">
+                    <h3 class="skill-title">AI & Machine Learning</h3>
+                    <div class="skill-list">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>PyTorch</span>
+                        <span>LangChain</span>
+                        <span>Computer Vision</span>
+                        <span>NLP</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-title">Full-Stack Development</h3>
+                    <div class="skill-list">
+                        <span>React</span>
+                        <span>Angular</span>
+                        <span>Django</span>
+                        <span>FastAPI</span>
+                        <span>TypeScript</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3 class="skill-title">Cloud & Infrastructure</h3>
+                    <div class="skill-list">
+                        <span>AWS</span>
+                        <span>Azure</span>
+                        <span>Docker</span>
+                        <span>Kubernetes</span>
+                        <span>Databricks</span>
+                        <span>Terraform</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="label">Experience</span>
+                <h2 class="section-title">Professional Journey</h2>
+            </div>
+
+            <div class="experience-list">
+                <article class="experience-item">
+                    <div class="exp-meta">
+                        <span class="exp-date">May 2025 — Aug 2025</span>
+                        <span class="exp-company">PETRONAS Canada</span>
+                    </div>
+                    <div class="exp-content">
+                        <h3 class="exp-role">AI Engineering Intern</h3>
+                        <p class="exp-desc">
+                            Developed full-stack agentic AI chatbot with React frontend and FastAPI backend,
+                            saving $20K+/yr. Built log digitizer using computer vision to convert 300+ well
+                            cutting logs worth $150k+.
+                        </p>
+                        <div class="exp-tags">
+                            <span>Python</span>
+                            <span>React</span>
+                            <span>FastAPI</span>
+                            <span>LangChain</span>
+                            <span>Azure</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="experience-item">
+                    <div class="exp-meta">
+                        <span class="exp-date">Jan 2025 — Apr 2025</span>
+                        <span class="exp-company">Sun Life</span>
+                    </div>
+                    <div class="exp-content">
+                        <h3 class="exp-role">Solution Architect Intern</h3>
+                        <p class="exp-desc">
+                            Created serverless RAG chatbot on AWS cloud to automate ASD document analysis.
+                            Developed containerized solution on OpenShift, reducing system stress by 20%.
+                        </p>
+                        <div class="exp-tags">
+                            <span>AWS</span>
+                            <span>Python</span>
+                            <span>Kubernetes</span>
+                            <span>Docker</span>
+                            <span>Terraform</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="experience-item">
+                    <div class="exp-meta">
+                        <span class="exp-date">Jan 2024 — Dec 2024</span>
+                        <span class="exp-company">TC Energy</span>
+                    </div>
+                    <div class="exp-content">
+                        <h3 class="exp-role">Systems Operations Intern</h3>
+                        <p class="exp-desc">
+                            Designed custom applications using Power Apps, developed analytical dashboards
+                            through Power BI, and built ETL pipelines handling 3M+ alarms.
+                        </p>
+                        <div class="exp-tags">
+                            <span>Power Apps</span>
+                            <span>Power BI</span>
+                            <span>Angular</span>
+                            <span>Django</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="experience-item">
+                    <div class="exp-meta">
+                        <span class="exp-date">May 2023 — Aug 2023</span>
+                        <span class="exp-company">Western Heritage UAV</span>
+                    </div>
+                    <div class="exp-content">
+                        <h3 class="exp-role">Machine Learning Developer</h3>
+                        <p class="exp-desc">
+                            Automated detection of animal track damage on crop fields, reducing manual
+                            work by 95% and saving $90K/yr using custom CNN architecture based on U-Net.
+                        </p>
+                        <div class="exp-tags">
+                            <span>TensorFlow</span>
+                            <span>PyTorch</span>
+                            <span>Computer Vision</span>
+                            <span>ArcGIS</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="label">Projects</span>
+                <h2 class="section-title">Featured Work</h2>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card project-featured">
+                    <div class="project-number">01</div>
+                    <h3 class="project-title">Agentic AI Chatbot</h3>
+                    <p class="project-desc">
+                        Full-stack chatbot with React frontend and FastAPI backend, providing
+                        real-time database analysis using NLP and Model Context Protocol.
+                    </p>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>FastAPI</span>
+                        <span>LangChain</span>
+                        <span>Azure</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="project-link"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">02</div>
+                    <h3 class="project-title">Log Digitizer with CV</h3>
+                    <p class="project-desc">
+                        Computer vision solution converting 300+ well cutting logs worth
+                        $150k+ with 95% reduction in digitization time.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>OpenCV</span>
+                        <span>TensorFlow</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">03</div>
+                    <h3 class="project-title">Serverless RAG System</h3>
+                    <p class="project-desc">
+                        AWS cloud-based RAG chatbot automating document analysis and
+                        generating Infrastructure as Code templates.
+                    </p>
+                    <div class="project-tags">
+                        <span>AWS Lambda</span>
+                        <span>Bedrock</span>
+                        <span>Python</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-number">04</div>
+                    <h3 class="project-title">Agricultural AI Detection</h3>
+                    <p class="project-desc">
+                        Custom U-Net CNN for automated crop field damage detection
+                        with 80% improved validation accuracy.
+                    </p>
+                    <div class="project-tags">
+                        <span>PyTorch</span>
+                        <span>U-Net</span>
+                        <span>ArcGIS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-dark">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="label">Contact</span>
+                    <h2 class="section-title">Let's work together.</h2>
+                    <p class="text-large">
+                        I'm always open to discussing new opportunities,
+                        interesting projects, or just having a conversation.
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:harryz6560@gmail.com" class="contact-link">
+                            <span class="contact-label">Email</span>
+                            <span class="contact-value">harryz6560@gmail.com</span>
+                        </a>
+                        <a href="https://linkedin.com/in/wen-zhao-harry6560" target="_blank" class="contact-link">
+                            <span class="contact-label">LinkedIn</span>
+                            <span class="contact-value">wen-zhao-harry6560</span>
+                        </a>
+                        <a href="https://github.com/harryz6560" target="_blank" class="contact-link">
+                            <span class="contact-label">GitHub</span>
+                            <span class="contact-value">harryz6560</span>
+                        </a>
+                        <a href="tel:587-500-8957" class="contact-link">
+                            <span class="contact-label">Phone</span>
+                            <span class="contact-value">587-500-8957</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <p>&copy; 2025 Harry Zhao</p>
+                <div class="footer-links">
+                    <a href="https://github.com/harryz6560" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/wen-zhao-harry6560" target="_blank"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="mailto:harryz6560@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Resume Modal -->
+    <div id="resumeModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Resume</h3>
+                <div class="modal-actions">
+                    <button id="downloadResumeBtn" class="btn btn-ghost">Download PDF</button>
+                    <button id="closeModalBtn" class="modal-close">&times;</button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <iframe id="resumeViewer" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div id="notification" class="notification"></div>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
